@@ -1,0 +1,397 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2925.12 2143.8" width="2925.12" height="2143.8" id="md6ec08__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge--dotted .m-path,.mercat .m-edge--dotted{stroke-dasharray:2 3}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-frame{fill:none;stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-header{fill:var(--m-group-hdr)}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-group{font-size:12px;font-weight:600}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#md6ec08__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-hdr:#f4f4f4;--m-group-text:#1f1f1f;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#md6ec08__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-hdr:#292929;--m-group-text:#e3e3e3;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#md6ec08__root .m-node .flowchart-divider,#md6ec08__root .m-group .flowchart-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#md6ec08__root .m-edge--dotted .m-path{stroke-dasharray:3 3}#md6ec08__root .m-group&gt;.m-shape{stroke:none}#md6ec08__root .m-group&gt;.m-header{fill:var(--m-group-hdr);stroke:none}#md6ec08__root .m-label.flowchart-subgraph-title{fill:var(--m-text-sec);font-size:12px;font-weight:600}</style>
+  <style data-mercat-style="diagram">#md6ec08__root .m-s0 .m-shape,#md6ec08__root .m-s0 .m-path{fill:#1e293b;stroke:#38bdf8;stroke-width:2px}#md6ec08__root .m-s0 .m-label,#md6ec08__root .m-s0.m-label{fill:#f8fafc}#md6ec08__root .m-s1 .m-shape,#md6ec08__root .m-s1 .m-path{fill:#064e3b;stroke:#10b981;stroke-width:2px}#md6ec08__root .m-s1 .m-label,#md6ec08__root .m-s1.m-label{fill:#ecfdf5}#md6ec08__root .m-s2 .m-shape,#md6ec08__root .m-s2 .m-path{fill:#1e1b4b;stroke:#818cf8;stroke-width:2px}#md6ec08__root .m-s2 .m-label,#md6ec08__root .m-s2.m-label{fill:#eef2ff}#md6ec08__root .m-s3 .m-shape,#md6ec08__root .m-s3 .m-path{fill:#451a03;stroke:#f59e0b;stroke-width:2px}#md6ec08__root .m-s3 .m-label,#md6ec08__root .m-s3.m-label{fill:#fffbeb}#md6ec08__root .m-s4 .m-shape,#md6ec08__root .m-s4 .m-path{fill:#31102f;stroke:#e879f9;stroke-width:2px}#md6ec08__root .m-s4 .m-label,#md6ec08__root .m-s4.m-label{fill:#fdf4ff}#md6ec08__root .m-s5 .m-shape,#md6ec08__root .m-s5 .m-path{fill:#4c0519;stroke:#fb7185;stroke-width:2px}#md6ec08__root .m-s5 .m-label,#md6ec08__root .m-s5.m-label{fill:#ffe4e6}</style>
+  <g class="mercat mercat-flowchart">
+    <defs>
+      <marker id="md6ec08__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g>
+      <g class="m-node m-group" id="md6ec08__group__DNS_5fTLS" data-role="container">
+        <rect x="65" y="325.8" width="1020.73" height="121.8" rx="6" ry="6" class="m-shape"/>
+        <path d="M 65 331.8 Q 65 325.8, 71 325.8 L 1079.73 325.8 Q 1085.73 325.8, 1085.73 331.8 L 1085.73 353.8 L 65 353.8 Z" class="m-header"/>
+        <line x1="65" y1="353.8" x2="1085.73" y2="353.8" class="flowchart-divider"/>
+        <rect x="65" y="325.8" width="1020.73" height="121.8" rx="6" ry="6" class="m-frame"/>
+        <text x="77" y="339.8" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Self-Managed DNS &amp; TLS Control Plane</text>
+      </g>
+      <g class="m-node m-group" id="md6ec08__group__K8s" data-role="container">
+        <rect x="1165.73" y="20" width="727.47" height="1280.6" rx="6" ry="6" class="m-shape"/>
+        <path d="M 1165.73 26 Q 1165.73 20, 1171.73 20 L 1887.2 20 Q 1893.2 20, 1893.2 26 L 1893.2 48 L 1165.73 48 Z" class="m-header"/>
+        <line x1="1165.73" y1="48" x2="1893.2" y2="48" class="flowchart-divider"/>
+        <rect x="1165.73" y="20" width="727.47" height="1280.6" rx="6" ry="6" class="m-frame"/>
+        <text x="1177.73" y="34" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Portable Kubernetes Cluster (k3s / Any Cloud K8s / Bare-Metal)</text>
+        <g class="m-node m-group" id="md6ec08__group__Secrets_5fLayer" data-role="container">
+          <rect x="1185.73" y="68" width="687.47" height="137.8" rx="6" ry="6" class="m-shape"/>
+          <path d="M 1185.73 74 Q 1185.73 68, 1191.73 68 L 1867.2 68 Q 1873.2 68, 1873.2 74 L 1873.2 96 L 1185.73 96 Z" class="m-header"/>
+          <line x1="1185.73" y1="96" x2="1873.2" y2="96" class="flowchart-divider"/>
+          <rect x="1185.73" y="68" width="687.47" height="137.8" rx="6" ry="6" class="m-frame"/>
+          <text x="1197.73" y="82" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Zero-Trust Secrets Sync (Kubernetes Native)</text>
+        </g>
+        <g class="m-node m-group" id="md6ec08__group__Pods" data-role="container">
+          <rect x="1345.49" y="741.4" width="367.95" height="309.4" rx="6" ry="6" class="m-shape"/>
+          <path d="M 1345.49 747.4 Q 1345.49 741.4, 1351.49 741.4 L 1707.44 741.4 Q 1713.44 741.4, 1713.44 747.4 L 1713.44 769.4 L 1345.49 769.4 Z" class="m-header"/>
+          <line x1="1345.49" y1="769.4" x2="1713.44" y2="769.4" class="flowchart-divider"/>
+          <rect x="1345.49" y="741.4" width="367.95" height="309.4" rx="6" ry="6" class="m-frame"/>
+          <text x="1357.49" y="755.4" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Application Pods (OCI Container Registry)</text>
+        </g>
+      </g>
+      <g class="m-node m-group" id="md6ec08__group__Adapter_5fTargets" data-role="container">
+        <rect x="65" y="1428.6" width="734.92" height="695.2" rx="6" ry="6" class="m-shape"/>
+        <path d="M 65 1434.6 Q 65 1428.6, 71 1428.6 L 793.92 1428.6 Q 799.92 1428.6, 799.92 1434.6 L 799.92 1456.6 L 65 1456.6 Z" class="m-header"/>
+        <line x1="65" y1="1456.6" x2="799.92" y2="1456.6" class="flowchart-divider"/>
+        <rect x="65" y="1428.6" width="734.92" height="695.2" rx="6" ry="6" class="m-frame"/>
+        <text x="77" y="1442.6" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Cloud-Agnostic Backends &amp; Scanner Worker (Swappable via Adapters)</text>
+      </g>
+      <g class="m-node m-group" id="md6ec08__group__Data_5fObs_5fFinOps" data-role="container">
+        <rect x="1973.2" y="1170.8" width="586.93" height="387.6" rx="6" ry="6" class="m-shape"/>
+        <path d="M 1973.2 1176.8 Q 1973.2 1170.8, 1979.2 1170.8 L 2554.12 1170.8 Q 2560.12 1170.8, 2560.12 1176.8 L 2560.12 1198.8 L 1973.2 1198.8 Z" class="m-header"/>
+        <line x1="1973.2" y1="1198.8" x2="2560.12" y2="1198.8" class="flowchart-divider"/>
+        <rect x="1973.2" y="1170.8" width="586.93" height="387.6" rx="6" ry="6" class="m-frame"/>
+        <text x="1985.2" y="1184.8" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Persistence, Observability &amp; FinOps</text>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__Kong__AngularPod__0" data-role="connector">
+        <path d="M 1404.26 621.4 L 1404.26 651.4 Q 1404.26 657.4, 1410.26 657.4 L 1523.46 657.4 Q 1529.46 657.4, 1529.46 663.4 L 1529.46 788.05" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__Kong__VaultSvc__0" data-role="connector">
+        <path d="M 1529.46 621.4 L 1529.46 881.85" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__Kong__OpsSvc__0" data-role="connector">
+        <path d="M 1565.07 621.4 L 1565.07 651.4 Q 1565.07 657.4, 1559.07 657.4 L 1535.46 657.4 Q 1529.46 657.4, 1529.46 663.4 L 1529.46 975.65" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__K8sSecret__VaultSvc__0" data-role="connector">
+        <path d="M 1706.53 185.8 L 1706.53 306.25 Q 1706.53 312.25, 1700.53 312.25 L 1510.46 312.25 Q 1504.46 312.25, 1504.46 318.25 L 1504.46 492.6 Q 1504.46 498.6, 1510.46 498.6 L 1716.48 498.6 Q 1722.48 498.6, 1722.48 504.6 L 1722.48 653.95 Q 1722.48 659.95, 1716.48 659.95 L 1535.46 659.95 Q 1529.46 659.95, 1529.46 665.95 L 1529.46 881.85" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__K8sSecret__OpsSvc__0" data-role="connector">
+        <path d="M 1706.53 185.8 L 1706.53 322.25 Q 1706.53 328.25, 1700.53 328.25 L 1560.46 328.25 Q 1554.46 328.25, 1554.46 334.25 L 1554.46 476.6 Q 1554.46 482.6, 1560.46 482.6 L 1766.48 482.6 Q 1772.48 482.6, 1772.48 488.6 L 1772.48 669.95 Q 1772.48 675.95, 1766.48 675.95 L 1535.46 675.95 Q 1529.46 675.95, 1529.46 681.95 L 1529.46 975.65" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__K8sSecret__Kong__0" data-role="connector">
+        <path d="M 1706.53 185.8 L 1706.53 290.25 Q 1706.53 296.25, 1700.53 296.25 L 1460.46 296.25 Q 1454.46 296.25, 1454.46 302.25 L 1454.46 495.15 Q 1454.46 501.15, 1460.46 501.15 L 1505.47 501.15 Q 1511.47 501.15, 1511.47 507.15 L 1511.47 566.25" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__VaultSvc__WorkloadID__0" data-role="connector">
+        <path d="M 1529.46 937 L 1529.46 1226.8" class="m-path"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__OpsSvc__WorkloadID__0" data-role="connector">
+        <path d="M 1529.46 1030.8 L 1529.46 1198.8 Q 1529.46 1204.8, 1535.46 1204.8 L 1663.07 1204.8 Q 1669.07 1204.8, 1669.07 1210.8 L 1669.07 1226.8" class="m-path"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__ESO__WorkloadID__0" data-role="connector">
+        <path d="M 1322.79 177.8 L 1322.79 274.25 Q 1322.79 280.25, 1328.79 280.25 L 1598.46 280.25 Q 1604.46 280.25, 1604.46 286.25 L 1604.46 460.6 Q 1604.46 466.6, 1610.46 466.6 L 1816.48 466.6 Q 1822.48 466.6, 1822.48 472.6 L 1822.48 731.3 Q 1822.48 737.3, 1816.48 737.3 L 1784.44 737.3 Q 1778.44 737.3, 1778.44 743.3 L 1778.44 1111.45 Q 1778.44 1117.45, 1772.44 1117.45 L 1747.38 1117.45 Q 1741.38 1117.45, 1741.38 1123.45 L 1741.38 1226.8" class="m-path"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__Kong__LogAgent__0" data-role="connector">
+        <path d="M 1323.85 621.4 L 1323.85 1225.45" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__VaultSvc__LogAgent__0" data-role="connector">
+        <path d="M 1529.46 937 L 1529.46 1174.8 Q 1529.46 1180.8, 1523.46 1180.8 L 1358.86 1180.8 Q 1352.86 1180.8, 1352.86 1186.8 L 1352.86 1225.45" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__OpsSvc__LogAgent__0" data-role="connector">
+        <path d="M 1529.46 1030.8 L 1529.46 1186.8 Q 1529.46 1192.8, 1523.46 1192.8 L 1412.67 1192.8 Q 1406.67 1192.8, 1406.67 1198.8 L 1406.67 1225.45" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__ServerlessWorker__ObjectStore__0" data-role="connector">
+        <path d="M 300 1860.2 L 300 1517 Q 300 1511, 306 1511 L 320 1511" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__ServerlessWorker__OPA__0" data-role="connector">
+        <path d="M 584.13 1887.1 L 632.65 1887.1" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__MsgBroker__ServerlessWorker__0" data-role="connector">
+        <path d="M 432.46 1740.2 L 432.46 1858.85" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__ServerlessWorker__CleanStore__0" data-role="connector">
+        <path d="M 432.46 1914 L 432.46 2032.65" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__ServerlessWorker__ResultQueue__0" data-role="connector">
+        <path d="M 502.3 1914 L 502.3 1944 Q 502.3 1950, 508.3 1950 L 697.4 1950 Q 703.4 1950, 703.4 1956 L 703.4 2040.65" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__User__CustomDNS__0" data-role="connector">
+        <path d="M 575.36 155.35 L 575.36 243.8 Q 575.36 249.8, 569.36 249.8 L 214.08 249.8 Q 208.08 249.8, 208.08 255.8 L 208.08 372.45" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__User__Kong__0" data-role="connector">
+        <path d="M 525.21 155.35 L 525.21 258.25 Q 525.21 264.25, 519.21 264.25 L 26 264.25 Q 20 264.25, 20 270.25 L 20 588.5 Q 20 594.5, 26 594.5 L 1230.1 594.5" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__CertMgr__Kong__0" data-role="connector">
+        <path d="M 583.34 427.6 L 583.34 525.6 Q 583.34 531.6, 589.34 531.6 L 1371.46 531.6 Q 1377.46 531.6, 1377.46 537.6 L 1377.46 566.25" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__User__ObjectStore__0" data-role="connector">
+        <path d="M 625.52 155.35 L 625.52 258.25 Q 625.52 264.25, 631.52 264.25 L 1119.73 264.25 Q 1125.73 264.25, 1125.73 270.25 L 1125.73 476.6 Q 1125.73 482.6, 1131.73 482.6 L 1523.46 482.6 Q 1529.46 482.6, 1529.46 488.6 L 1529.46 763.3 Q 1529.46 769.3, 1535.46 769.3 L 1932.2 769.3 Q 1938.2 769.3, 1938.2 775.3 L 1938.2 1012.9 Q 1938.2 1018.9, 1944.2 1018.9 L 2749.12 1018.9 Q 2755.12 1018.9, 2755.12 1024.9 L 2755.12 1283.7 Q 2755.12 1289.7, 2749.12 1289.7 L 549.55 1289.7 Q 543.55 1289.7, 543.55 1295.7 L 543.55 1517.13" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__WorkloadID__SecretVault__0" data-role="connector">
+        <path d="M 1669.07 1280.6 L 1669.07 1541.5 Q 1669.07 1547.5, 1663.07 1547.5 L 26 1547.5 Q 20 1547.5, 20 1553.5 L 20 2055.92 Q 20 2061.92, 26 2061.92 L 83.65 2061.92" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__WorkloadID__ObjectStore__0" data-role="connector">
+        <path d="M 1596.77 1280.6 L 1596.77 1384.6 Q 1596.77 1390.6, 1590.77 1390.6 L 438.46 1390.6 Q 432.46 1390.6, 432.46 1396.6 L 432.46 1475.25" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__WorkloadID__MsgBroker__0" data-role="connector">
+        <path d="M 1741.38 1280.6 L 1741.38 1701.02 Q 1741.38 1707.02, 1735.38 1707.02 L 527.26 1707.02" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__ESO__SecretVault__0" data-role="connector">
+        <path d="M 1322.79 179.15 L 1322.79 258.25 Q 1322.79 264.25, 1328.79 264.25 L 1932.2 264.25 Q 1938.2 264.25, 1938.2 270.25 L 1938.2 747.3 Q 1938.2 753.3, 1944.2 753.3 L 1982.2 753.3 Q 1988.2 753.3, 1988.2 759.3 L 1988.2 980.9 Q 1988.2 986.9, 1994.2 986.9 L 2849.12 986.9 Q 2855.12 986.9, 2855.12 992.9 L 2855.12 1743.3 Q 2855.12 1749.3, 2849.12 1749.3 L 51 1749.3 Q 45 1749.3, 45 1755.3 L 45 2069.88 Q 45 2075.88, 51 2075.88 L 83.65 2075.88" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__VaultSvc__ObjectStore__0" data-role="connector">
+        <path d="M 1529.46 937 L 1529.46 1124.89 Q 1529.46 1130.89, 1535.46 1130.89 L 2649.12 1130.89 Q 2655.12 1130.89, 2655.12 1136.89 L 2655.12 1283.7 Q 2655.12 1289.7, 2649.12 1289.7 L 549.55 1289.7 Q 543.55 1289.7, 543.55 1295.7 L 543.55 1503.17" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__VaultSvc__MsgBroker__0" data-role="connector">
+        <path d="M 1529.46 937 L 1529.46 1110.65 Q 1529.46 1116.65, 1535.46 1116.65 L 2699.12 1116.65 Q 2705.12 1116.65, 2705.12 1122.65 L 2705.12 1713.58 Q 2705.12 1719.58, 2699.12 1719.58 L 527.26 1719.58" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__VaultSvc__ResultQueue__0" data-role="connector">
+        <path d="M 1649.46 900 L 2899.12 900 Q 2905.12 900, 2905.12 906 L 2905.12 2062.9 Q 2905.12 2068.9, 2899.12 2068.9 L 781.27 2068.9" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__VaultSvc__CleanStore__0" data-role="connector">
+        <path d="M 1649.46 922 L 2879.12 922 Q 2885.12 922, 2885.12 928 L 2885.12 2112 Q 2885.12 2118, 2879.12 2118 L 566 2118 Q 560 2118, 560 2112 L 560 2102.4" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__ServerlessWorker__SecretVault__0" data-role="connector">
+        <path d="M 362.62 1914 L 362.62 1944 Q 362.62 1950, 356.62 1950 L 236.75 1950 Q 230.75 1950, 230.75 1956 L 230.75 2032.65" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__VaultSvc__Postgres__0" data-role="connector">
+        <path d="M 1529.46 937 L 1529.46 1145.93 Q 1529.46 1151.93, 1535.46 1151.93 L 2364.95 1151.93 Q 2370.95 1151.93, 2370.95 1157.93 L 2370.95 1217.66" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__OpsSvc__Postgres__0" data-role="connector">
+        <path d="M 1529.46 1030.8 L 1529.46 1134.58 Q 1529.46 1140.58, 1535.46 1140.58 L 2421.34 1140.58 Q 2427.34 1140.58, 2427.34 1146.58 L 2427.34 1217.66" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__LogAgent__LogSink__0" data-role="connector">
+        <path d="M 1352.86 1280.6 L 1352.86 1372.6 Q 1352.86 1378.6, 1358.86 1378.6 L 2260.66 1378.6 Q 2266.66 1378.6, 2266.66 1384.6 L 2266.66 1483.25" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__OpsSvc__LogSink__0" data-role="connector">
+        <path d="M 1529.46 1030.8 L 1529.46 1139.13 Q 1529.46 1145.13, 1535.46 1145.13 L 2599.12 1145.13 Q 2605.12 1145.13, 2605.12 1151.13 L 2605.12 1505.5 Q 2605.12 1511.5, 2599.12 1511.5 L 2388.38 1511.5" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__OpsSvc__FinOps__0" data-role="connector">
+        <path d="M 1529.46 1030.8 L 1529.46 1162.8 Q 1529.46 1168.8, 1535.46 1168.8 L 2099.68 1168.8 Q 2105.68 1168.8, 2105.68 1174.8 L 2105.68 1225.45" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__ESO__K8sSecret__0" data-role="connector">
+        <path d="M 1439.86 150.9 L 1558.51 150.9" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="md6ec08__edge__CertMgr__LetsEncrypt__0" data-role="connector">
+        <path d="M 716.88 400.7 L 834.18 400.7" class="m-path" marker-start="url(#md6ec08__mk-arrow)" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--dotted" id="md6ec08__edge__CustomDNS__CertMgr__0" data-role="connector">
+        <path d="M 331.15 400.7 L 449.8 400.7" class="m-path" marker-end="url(#md6ec08__mk-arrow)"/>
+      </g>
+      <g class="m-node m-node--stadium m-s0" id="md6ec08__node__User" data-role="vertex">
+        <rect x="463.05" y="118.45" width="224.62" height="36.9" rx="18.45" ry="18.45" class="m-shape"/>
+        <text x="575.36" y="136.9" class="m-label t-label" text-anchor="middle">User Browser: Angular v22 SPA</text>
+      </g>
+      <g class="m-node m-node--rect m-s1" id="md6ec08__node__Kong" data-role="vertex">
+        <rect x="1231.45" y="567.6" width="426.03" height="53.8" class="m-shape"/>
+        <text x="1444.46" y="594.5" class="m-label t-label" text-anchor="middle"><tspan x="1444.46" dy="-8.45px">Kong API Gateway (DB-less Ingress)</tspan><tspan x="1444.46" dy="16.9px">TLS Termination (K8s Secret) | JWT | Rate-Limit | Correlation-ID</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s2" id="md6ec08__node__LogAgent" data-role="vertex">
+        <rect x="1233.25" y="1226.8" width="239.22" height="53.8" class="m-shape"/>
+        <text x="1352.86" y="1253.7" class="m-label t-label" text-anchor="middle"><tspan x="1352.86" dy="-8.45px">OpenTelemetry / Fluent Bit Agent</tspan><tspan x="1352.86" dy="16.9px">(Vendor-Agnostic Log Shipper)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s2" id="md6ec08__node__WorkloadID" data-role="vertex">
+        <rect x="1512.47" y="1226.8" width="313.2" height="53.8" class="m-shape"/>
+        <text x="1669.07" y="1253.7" class="m-label t-label" text-anchor="middle"><tspan x="1669.07" dy="-8.45px">Workload Identity / OIDC Federation</tspan><tspan x="1669.07" dy="16.9px">(IRSA on AWS / Vault K8s Auth On-Prem)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s3" id="md6ec08__node__FinOps" data-role="vertex">
+        <rect x="1993.2" y="1226.8" width="224.97" height="53.8" class="m-shape"/>
+        <text x="2105.68" y="1253.7" class="m-label t-label" text-anchor="middle"><tspan x="2105.68" dy="-8.45px">Cost &amp; Budget Control</tspan><tspan x="2105.68" dy="16.9px">(AWS Budgets API / OpenCost)</tspan></text>
+      </g>
+      <g class="m-node m-node--cylinder m-s4" id="md6ec08__node__Postgres" data-role="vertex">
+        <path d="M 2258.17 1229.27 L 2258.17 1278.13 A 140.98 10.47 0 0 0 2540.12 1278.13 L 2540.12 1229.27 Z" class="m-shape"/>
+        <ellipse cx="2399.15" cy="1229.27" rx="140.98" ry="10.47" class="m-shape"/>
+        <text x="2399.15" y="1264.17" class="m-label t-label" text-anchor="middle"><tspan x="2399.15" dy="-8.45px">PostgreSQL 16</tspan><tspan x="2399.15" dy="16.9px">(Amazon RDS / Self-Hosted StatefulSet)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s3" id="md6ec08__node__LogSink" data-role="vertex">
+        <rect x="2146.29" y="1484.6" width="240.74" height="53.8" class="m-shape"/>
+        <text x="2266.66" y="1511.5" class="m-label t-label" text-anchor="middle"><tspan x="2266.66" dy="-8.45px">Centralized Log Sink</tspan><tspan x="2266.66" dy="16.9px">(AWS CloudWatch / Grafana Loki)</tspan></text>
+      </g>
+      <g class="m-node m-node--cylinder m-s3" id="md6ec08__node__ObjectStore" data-role="vertex">
+        <path d="M 321.36 1487.07 L 321.36 1535.93 A 111.1 10.47 0 0 0 543.55 1535.93 L 543.55 1487.07 Z" class="m-shape"/>
+        <ellipse cx="432.46" cy="1487.07" rx="111.1" ry="10.47" class="m-shape"/>
+        <text x="432.46" y="1521.97" class="m-label t-label" text-anchor="middle"><tspan x="432.46" dy="-8.45px">Quarantine Object Store</tspan><tspan x="432.46" dy="16.9px">(AWS S3 / MinIO)</tspan></text>
+      </g>
+      <g class="m-node m-node--subroutine m-s3" id="md6ec08__node__MsgBroker" data-role="vertex">
+        <rect x="339.01" y="1686.4" width="186.9" height="53.8" class="m-shape"/>
+        <line x1="345.01" y1="1686.4" x2="345.01" y2="1740.2" class="flowchart-divider"/>
+        <line x1="519.91" y1="1686.4" x2="519.91" y2="1740.2" class="flowchart-divider"/>
+        <text x="432.46" y="1713.3" class="m-label t-label" text-anchor="middle"><tspan x="432.46" dy="-8.45px">scan.requested + DLQ</tspan><tspan x="432.46" dy="16.9px">(AWS SQS / RabbitMQ)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s3" id="md6ec08__node__ServerlessWorker" data-role="vertex">
+        <rect x="280.78" y="1860.2" width="303.35" height="53.8" class="m-shape"/>
+        <text x="432.46" y="1887.1" class="m-label t-label" text-anchor="middle"><tspan x="432.46" dy="-8.45px">Sandboxed Scanner Worker + OPA</tspan><tspan x="432.46" dy="16.9px">(Container, No Ingress, No DB Access)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s3" id="md6ec08__node__OPA" data-role="vertex">
+        <rect x="634" y="1860.2" width="156" height="53.8" class="m-shape"/>
+        <text x="712" y="1887.1" class="m-label t-label" text-anchor="middle"><tspan x="712" dy="-8.45px">OPA Sidecar</tspan><tspan x="712" dy="16.9px">(Rego Policies)</tspan></text>
+      </g>
+      <g class="m-node m-node--cylinder m-s5" id="md6ec08__node__SecretVault" data-role="vertex">
+        <path d="M 85 2044.47 L 85 2093.33 A 145.75 10.47 0 0 0 376.49 2093.33 L 376.49 2044.47 Z" class="m-shape"/>
+        <ellipse cx="230.75" cy="2044.47" rx="145.75" ry="10.47" class="m-shape"/>
+        <text x="230.75" y="2079.37" class="m-label t-label" text-anchor="middle"><tspan x="230.75" dy="-8.45px">External Secret Manager</tspan><tspan x="230.75" dy="16.9px">(AWS Secrets Manager / HashiCorp Vault)</tspan></text>
+      </g>
+      <g class="m-node m-node--cylinder m-s3" id="md6ec08__node__CleanStore" data-role="vertex">
+        <path d="M 416.49 2044.47 L 416.49 2093.33 A 85.19 10.47 0 0 0 586.88 2093.33 L 586.88 2044.47 Z" class="m-shape"/>
+        <ellipse cx="501.69" cy="2044.47" rx="85.19" ry="10.47" class="m-shape"/>
+        <text x="501.69" y="2079.37" class="m-label t-label" text-anchor="middle"><tspan x="501.69" dy="-8.45px">Verified Object Vault</tspan><tspan x="501.69" dy="16.9px">(Redacted JSON Reports)</tspan></text>
+      </g>
+      <g class="m-node m-node--subroutine m-s3" id="md6ec08__node__ResultQueue" data-role="vertex">
+        <rect x="626.88" y="2042" width="153.04" height="53.8" class="m-shape"/>
+        <line x1="632.88" y1="2042" x2="632.88" y2="2095.8" class="flowchart-divider"/>
+        <line x1="773.92" y1="2042" x2="773.92" y2="2095.8" class="flowchart-divider"/>
+        <text x="703.4" y="2068.9" class="m-label t-label" text-anchor="middle"><tspan x="703.4" dy="-8.45px">scan.completed + DLQ</tspan><tspan x="703.4" dy="16.9px">(SQS / RabbitMQ)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s5" id="md6ec08__node__ESO" data-role="vertex">
+        <rect x="1205.73" y="124" width="234.13" height="53.8" class="m-shape"/>
+        <text x="1322.79" y="150.9" class="m-label t-label" text-anchor="middle"><tspan x="1322.79" dy="-8.45px">External Secrets Operator (ESO)</tspan><tspan x="1322.79" dy="16.9px">(Polls &amp; Syncs Secrets)</tspan></text>
+      </g>
+      <g class="m-node m-node--cylinder m-s5" id="md6ec08__node__K8sSecret" data-role="vertex">
+        <path d="M 1559.86 126.47 L 1559.86 175.33 A 146.67 10.47 0 0 0 1853.2 175.33 L 1853.2 126.47 Z" class="m-shape"/>
+        <ellipse cx="1706.53" cy="126.47" rx="146.67" ry="10.47" class="m-shape"/>
+        <text x="1706.53" y="161.37" class="m-label t-label" text-anchor="middle"><tspan x="1706.53" dy="-8.45px">K8s Native Secrets</tspan><tspan x="1706.53" dy="16.9px">(DB_URL, JWT_PUBLIC_KEY, HMAC_KEY)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s1" id="md6ec08__node__CustomDNS" data-role="vertex">
+        <rect x="85" y="373.8" width="246.15" height="53.8" class="m-shape"/>
+        <text x="208.08" y="400.7" class="m-label t-label" text-anchor="middle"><tspan x="208.08" dy="-8.45px">Self-Managed DNS Provider</tspan><tspan x="208.08" dy="16.9px">(A / CNAME Records -&gt; Ingress IP)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s1" id="md6ec08__node__CertMgr" data-role="vertex">
+        <rect x="451.15" y="373.8" width="264.38" height="53.8" class="m-shape"/>
+        <text x="583.34" y="400.7" class="m-label t-label" text-anchor="middle"><tspan x="583.34" dy="-8.45px">cert-manager (Kubernetes)</tspan><tspan x="583.34" dy="16.9px">(ACME DNS-01 / HTTP-01 Challenge)</tspan></text>
+      </g>
+      <g class="m-node m-node--stadium m-s1" id="md6ec08__node__LetsEncrypt" data-role="vertex">
+        <rect x="835.53" y="373.8" width="230.2" height="53.8" rx="26.9" ry="26.9" class="m-shape"/>
+        <text x="950.63" y="400.7" class="m-label t-label" text-anchor="middle"><tspan x="950.63" dy="-8.45px">Let's Encrypt or Internal CA</tspan><tspan x="950.63" dy="16.9px">(Auto-Renewed TLS Secrets)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s2" id="md6ec08__node__AngularPod" data-role="vertex">
+        <rect x="1420.27" y="789.4" width="218.38" height="53.8" class="m-shape"/>
+        <text x="1529.46" y="816.3" class="m-label t-label" text-anchor="middle"><tspan x="1529.46" dy="-8.45px">Angular v22 Static Pod</tspan><tspan x="1529.46" dy="16.9px">(Zoneless Signals + FinOps UI)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s2" id="md6ec08__node__VaultSvc" data-role="vertex">
+        <rect x="1409.46" y="883.2" width="240" height="53.8" class="m-shape"/>
+        <text x="1529.46" y="910.1" class="m-label t-label" text-anchor="middle"><tspan x="1529.46" dy="-8.45px">NestJS Core Vault API</tspan><tspan x="1529.46" dy="16.9px">(Outbox Relay + Result Consumer)</tspan></text>
+      </g>
+      <g class="m-node m-node--rect m-s2" id="md6ec08__node__OpsSvc" data-role="vertex">
+        <rect x="1415.7" y="977" width="227.54" height="53.8" class="m-shape"/>
+        <text x="1529.46" y="1003.9" class="m-label t-label" text-anchor="middle"><tspan x="1529.46" dy="-8.45px">NestJS Ops &amp; FinOps API</tspan><tspan x="1529.46" dy="16.9px">(Logs, Costs, Reports)</tspan></text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1395.99" y="625.4" width="16.54" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1404.26" y="636.55" class="m-label t-edge" text-anchor="middle">/</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1438.69" y="670.25" width="86.78" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1482.07" y="681.4" class="m-label t-edge" text-anchor="middle">/api/v1/vault/*</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1533.46" y="631.1" width="80.94" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1573.93" y="642.25" class="m-label t-edge" text-anchor="middle">/api/v1/ops/*</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1651.7" y="535.85" width="96" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1699.7" y="547" class="m-label t-edge" text-anchor="middle">Mounted as Files</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1554.37" y="664.8" width="96" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1602.37" y="675.95" class="m-label t-edge" text-anchor="middle">Mounted as Files</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1382.85" y="387.55" width="119.23" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1442.46" y="398.7" class="m-label t-edge" text-anchor="middle">JWT Verification Key</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="235" y="1609.25" width="130" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="300" y="1620.4" class="m-label t-edge" text-anchor="middle">Reads Quarantine Object</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="539" y="1834.25" width="124" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="601" y="1845.4" class="m-label t-edge" text-anchor="middle">PolicyPort.evaluate()</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1622" y="2107.15" width="156" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1700" y="2118.3" class="m-label t-edge" text-anchor="middle">Reads Report for Validation</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="363.46" y="1789.05" width="138" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="432.46" y="1800.2" class="m-label t-edge" text-anchor="middle">Delivers scan.requested</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="366.46" y="1962.85" width="132" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="432.46" y="1974" class="m-label t-edge" text-anchor="middle">Writes Redacted Report</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="631.4" y="1984.85" width="144" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="703.4" y="1996" class="m-label t-edge" text-anchor="middle">Publishes scan.completed</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="102.02" y="276.65" width="212.11" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="208.08" y="287.8" class="m-label t-edge" text-anchor="middle">1. DNS Lookup (vault.yourdomain.com)</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="570.88" y="583.35" width="109.68" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="625.72" y="594.5" class="m-label t-edge" text-anchor="middle">2. HTTPS (TLS 1.3)</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="918.03" y="520.45" width="124.74" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="980.4" y="531.6" class="m-label t-edge" text-anchor="middle">Injects tls.crt &amp; tls.key</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="2668.12" y="1062.98" width="174" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="2755.12" y="1074.13" class="m-label t-edge" text-anchor="middle">Pre-Signed POST to Quarantine</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="884.85" y="1536.35" width="165.34" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="967.52" y="1547.5" class="m-label t-edge" text-anchor="middle">Short-Lived OIDC Credentials</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="931.95" y="1379.45" width="165.34" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1014.62" y="1390.6" class="m-label t-edge" text-anchor="middle">Short-Lived OIDC Credentials</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1050.97" y="1694.28" width="165.34" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1133.64" y="1705.43" class="m-label t-edge" text-anchor="middle">Short-Lived OIDC Credentials</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1345.06" y="1738.15" width="210" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1450.06" y="1749.3" class="m-label t-edge" text-anchor="middle">Fetches Secrets (IRSA / Vault Auth)</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1979.03" y="1292.7" width="180" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="2069.03" y="1303.85" class="m-label t-edge" text-anchor="middle">StoragePort: Upload URL + HEAD</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1516.52" y="1710.02" width="198" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1615.52" y="1721.17" class="m-label t-edge" text-anchor="middle">Outbox Relay: QueuePort.enqueue()</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1737.52" y="2057.75" width="210" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1842.52" y="2068.9" class="m-label t-edge" text-anchor="middle">QueuePort.consume(): scan.completed</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="125.75" y="1980.85" width="210" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="230.75" y="1992" class="m-label t-edge" text-anchor="middle">Fingerprint HMAC Key (Mounted File)</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="2094.56" y="1148.13" width="222" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="2205.56" y="1159.28" class="m-label t-edge" text-anchor="middle">Scans, Findings, Outbox + Audit Chain</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="2351.26" y="1184.33" width="162" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="2432.26" y="1195.48" class="m-label t-edge" text-anchor="middle">Read-Only Reporting Queries</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="2202.53" y="1420.45" width="128.27" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="2266.66" y="1431.6" class="m-label t-edge" text-anchor="middle">Structured JSON Logs</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="2564.12" y="1317.16" width="129.5" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="2628.88" y="1328.31" class="m-label t-edge" text-anchor="middle">LogQueryPort.search()</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1745.38" y="1157.65" width="156.17" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1823.46" y="1168.8" class="m-label t-edge" text-anchor="middle">CostPort.getBudgetStatus()</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1435.62" y="139.75" width="128.47" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1499.86" y="150.9" class="m-label t-edge" text-anchor="middle">Syncs &amp; Auto-Updates</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="704.31" y="389.55" width="142.43" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="775.53" y="400.7" class="m-label t-edge" text-anchor="middle">Automated Cert Issuance</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="334.69" y="389.55" width="112.91" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="391.15" y="400.7" class="m-label t-edge" text-anchor="middle">Domain Verification</text>
+      </g>
+    </g>
+  </g>
+</svg>

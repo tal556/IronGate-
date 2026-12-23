@@ -1,0 +1,116 @@
+---
+config:
+  htmlLabels: false
+  flowchart:
+    htmlLabels: false
+    curve: basis
+---
+%% IronGate target topology. Corrected version of diagram (3).svg.
+%% The reasons for each correction are in docs/documentation-review-and-corrections.md, Part 5.
+%% Render: npx -y -p @mermaid-js/mermaid-cli mmdc -i docs/architecture/irongate-architecture.mmd -o docs/architecture/irongate-architecture.svg -b white
+
+flowchart TB
+  user(["User Browser: Angular v22 SPA"])
+
+  subgraph dnsTls [Self-Managed DNS and TLS]
+    direction LR
+    dns["DNS Provider<br/>A / CNAME to Ingress IP"]
+    certMgr["cert-manager<br/>ACME DNS-01 / HTTP-01"]
+    ca(["Let's Encrypt or Internal CA"])
+  end
+
+  subgraph cluster [Kubernetes Cluster: EKS or k3s]
+    subgraph secretsSync [Secrets Sync]
+      direction LR
+      eso["External Secrets Operator<br/>Polls and Syncs Secrets"]
+      apiSecrets[("API Secrets as Files<br/>DB passwords")]
+      workerSecrets[("Worker Secret as File<br/>HMAC key")]
+    end
+
+    kong["Kong API Gateway<br/>TLS, Rate Limit, Correlation-ID"]
+
+    subgraph appPods [Application Pods]
+      angular["Angular v22 Static Pod"]
+      vaultApi["NestJS Core Vault API<br/>Outbox Relay + Result Consumer"]
+      opsApi["NestJS Ops and FinOps API<br/>Read-Only: Logs, Costs, Reports"]
+    end
+
+    subgraph workerPod [Scanner Worker Pod: No Ingress, No DB Access]
+      worker["Scanner Worker"]
+      parser["Sandboxed Parser Process<br/>No Network, No Credentials"]
+      opa["OPA Sidecar<br/>Rego Policies"]
+    end
+
+    logAgent["Fluent Bit / OTel Collector"]
+    identity["Workload Identity<br/>IRSA on AWS / Vault K8s Auth On-Prem"]
+  end
+
+  subgraph backends [Cloud-Agnostic Backends: Swappable via Adapters]
+    quarantine[("Quarantine Bucket<br/>S3 / MinIO")]
+    verified[("Verified Reports Bucket<br/>Redacted JSON Reports")]
+    requestQ[["scan.requested + DLQ<br/>SQS / RabbitMQ"]]
+    completedQ[["scan.completed + DLQ<br/>SQS / RabbitMQ"]]
+    secretStore[("Secrets Manager / Vault")]
+  end
+
+  subgraph dataLayer [Persistence, Observability and FinOps]
+    pg[("PostgreSQL 16 with RLS<br/>RDS / Self-Hosted StatefulSet")]
+    logSink["CloudWatch / Grafana Loki"]
+    cost["OpenCost / AWS Budgets"]
+  end
+
+  user -->|"1. DNS lookup"| dns
+  user -->|"2. HTTPS"| kong
+  user -.->|"Pre-Signed POST to Quarantine"| quarantine
+  dns -.->|"Domain Verification"| certMgr
+  certMgr <-->|"ACME"| ca
+  certMgr -->|"TLS Secret"| kong
+
+  kong -->|"/"| angular
+  kong -->|"/api/v1/vault/*"| vaultApi
+  kong -->|"/api/v1/ops/*"| opsApi
+
+  vaultApi -->|"StoragePort: Upload URL + HEAD"| quarantine
+  vaultApi -->|"Scans, Findings, Outbox + Audit Chain"| pg
+  vaultApi -->|"Outbox Relay: QueuePort.enqueue()"| requestQ
+  requestQ -->|"Delivers scan.requested"| worker
+  worker -->|"Reads Quarantine Object"| quarantine
+  worker -->|"Unpack and Parse"| parser
+  worker -->|"PolicyPort.evaluate()"| opa
+  worker -->|"Writes Redacted Report"| verified
+  worker -->|"Publishes scan.completed"| completedQ
+  completedQ -->|"QueuePort.consume(): scan.completed"| vaultApi
+  requestQ -.->|"DLQ: Marks Exhausted Scans Failed"| vaultApi
+  vaultApi -->|"Reads Report for Validation"| verified
+
+  opsApi -->|"Read-Only Reporting Queries"| pg
+  opsApi -->|"LogQueryPort.search()"| logSink
+  opsApi -->|"CostPort.getBudgetStatus()"| cost
+
+  eso -->|"Fetches Secrets: IRSA / Vault Auth"| secretStore
+  eso -->|"Syncs"| apiSecrets
+  eso -->|"Syncs"| workerSecrets
+  apiSecrets -.->|"Mounted as Files"| vaultApi
+  workerSecrets -.->|"Mounted as Files"| worker
+
+  identity -.->|"Short-Lived Credentials"| eso
+  identity -.->|"Short-Lived Credentials"| vaultApi
+  identity -.->|"Short-Lived Credentials"| worker
+
+  vaultApi -.-> logAgent
+  worker -.-> logAgent
+  logAgent -->|"Structured JSON Logs"| logSink
+
+  classDef userNode fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
+  classDef edgeNode fill:#064e3b,stroke:#10b981,stroke-width:2px,color:#ecfdf5
+  classDef appNode fill:#1e1b4b,stroke:#818cf8,stroke-width:2px,color:#eef2ff
+  classDef backendNode fill:#451a03,stroke:#f59e0b,stroke-width:2px,color:#fffbeb
+  classDef dataNode fill:#31102f,stroke:#e879f9,stroke-width:2px,color:#fdf4ff
+  classDef secretNode fill:#4c0519,stroke:#fb7185,stroke-width:2px,color:#ffe4e6
+
+  class user userNode
+  class dns,certMgr,ca,kong edgeNode
+  class angular,vaultApi,opsApi,worker,parser,opa,logAgent,identity appNode
+  class quarantine,verified,requestQ,completedQ,cost,logSink backendNode
+  class pg dataNode
+  class eso,apiSecrets,workerSecrets,secretStore secretNode
